@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated paper."
+title: "Surrogate-assisted multi-objective thermo-exergetic optimization of a finned solar air heater: code and data"
+authors:
+  - family-names: Raval
+    given-names: "Shruti J."
+    orcid: "https://orcid.org/0000-0003-1028-4070"
+  - family-names: Damor
+    given-names: Alpeshkumar
+    orcid: "https://orcid.org/0000-0002-8255-1425"
+  - family-names: Pandya
+    given-names: "Vishal A."
+    orcid: "https://orcid.org/0000-0001-8139-5291"
+  - family-names: Tadvi
+    given-names: "Prakash M."
+    orcid: "https://orcid.org/0009-0000-6044-8710"
+  - family-names: Singh
+    given-names: "Vijaypratap R."
+    orcid: "https://orcid.org/0009-0001-2285-3149"
+  - family-names: Mazmudar
+    given-names: Chintan
+    orcid: "https://orcid.org/0009-0003-5764-3533"
+license: MIT
+date-released: "2026-12-06"
