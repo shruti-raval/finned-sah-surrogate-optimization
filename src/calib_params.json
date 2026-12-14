@@ -1,0 +1,3 @@
+{"alpha_abs": 0.6796, "tau_alpha_effective": 0.611629, "kh": 0.269407, "Cd": 0.052007,
+ "basis": "joint fit to the finned natural-convection rig of Fakoor Pakdaman et al. (2011), 700-1000 W/m2, tilts 45 and 60 deg",
+ "legacy_numerical_calibration_to_Benhamza_2021": {"kh": 0.674039, "Cd": 0.703040, "ta": 0.551691}}
